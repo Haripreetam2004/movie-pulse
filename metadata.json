@@ -1,0 +1,6 @@
+{
+  "name": "CinemaPulse — Ticket & Snack Analytics",
+  "description": "Technical ETL and star schema analytics workbench unifying ticket and F&B sales across 45 Hyderabad multiplex halls in INR.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
